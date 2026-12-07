@@ -476,7 +476,7 @@ test("iOS Home Screen uses a real approved PNG rather than WebP", () => {
   assert.equal(file.readUInt32BE(16), 180);
   assert.equal(file.readUInt32BE(20), 180);
   assert.match(sw, /images\/h6-ios-icon-180\.png/);
-  assert.match(sw, /hangman-pwa-h6-v6/);
+  assert.match(sw, /hangman-pwa-h6-v7/);
 });
 
 
@@ -493,7 +493,7 @@ test("iOS touch icon is accessible at the standard site root", () => {
   assert.deepEqual(icon, original);
   assert.match(html, /rel="apple-touch-icon" sizes="180x180" href="\/apple-touch-icon\.png/);
   assert.match(sw, /\.\/apple-touch-icon\.png/);
-  assert.match(sw, /hangman-pwa-h6-v6/);
+  assert.match(sw, /hangman-pwa-h6-v7/);
   assert.ok(manifest.icons.some((icon) => icon.src === "./apple-touch-icon.png" && icon.type === "image/png"));
 });
 

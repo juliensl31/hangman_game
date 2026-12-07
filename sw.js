@@ -2,7 +2,7 @@
 
 // H6 : fichier HTML, catalogue, polices et illustrations accessibles sans réseau.
 // Modifier cette version lors d'un changement majeur des ressources mises en cache.
-const CACHE_NAME = "hangman-pwa-h6-v6";
+const CACHE_NAME = "hangman-pwa-h6-v7";
 const PRECACHE = [
   "./",
   "./index.html",
